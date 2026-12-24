@@ -1,0 +1,146 @@
+[
+  {
+    "topic": "Biochemistry",
+    "prompt": "Which molecule commonly transfers energy in cells?",
+    "options": [
+      "ATP",
+      "DNA",
+      "Water",
+      "Cellulose"
+    ],
+    "answer": 1,
+    "explanation": "ATP hydrolysis can be coupled to energy-requiring processes."
+  },
+  {
+    "topic": "Biochemistry",
+    "prompt": "What type of bond links amino acids in a protein?",
+    "options": [
+      "Glycosidic",
+      "Peptide",
+      "Phosphodiester",
+      "Ionic"
+    ],
+    "answer": 2,
+    "explanation": "A peptide bond joins the carboxyl group of one amino acid to the amino group of another."
+  },
+  {
+    "topic": "Biochemistry",
+    "prompt": "What is the usual effect of an enzyme on activation energy?",
+    "options": [
+      "Raises it",
+      "Lowers it",
+      "Eliminates the products",
+      "Changes the equilibrium constant"
+    ],
+    "answer": 2,
+    "explanation": "Enzymes accelerate reactions by lowering the activation energy without changing the equilibrium constant."
+  },
+  {
+    "topic": "Biochemistry",
+    "prompt": "An alpha helix is an example of which protein structure?",
+    "options": [
+      "Primary",
+      "Secondary",
+      "Quaternary",
+      "A nucleotide"
+    ],
+    "answer": 2,
+    "explanation": "An alpha helix is a regular secondary structure stabilized by backbone hydrogen bonds."
+  },
+  {
+    "topic": "Mathematics",
+    "prompt": "What is the mean of 8, 12 and 16?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "The sum is 36; dividing by three gives 12."
+  },
+  {
+    "topic": "Mathematics",
+    "prompt": "Solve 3x + 2 = 14.",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Subtract 2, then divide by 3."
+  },
+  {
+    "topic": "Mathematics",
+    "prompt": "What is 25% of 80?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "Multiply 80 by 0.25."
+  },
+  {
+    "topic": "Mathematics",
+    "prompt": "A module graded 14 has coefficient 2, and a module graded 8 has coefficient 1. What is the weighted mean?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "(14 × 2 + 8 × 1) / 3 = 12."
+  },
+  {
+    "topic": "Study skills",
+    "prompt": "Which technique involves retrieving information from memory without looking at notes?",
+    "options": [
+      "Active recall",
+      "Highlighting only",
+      "Copying notes",
+      "Reading passively"
+    ],
+    "answer": 1,
+    "explanation": "Active recall involves attempting to remember an answer before checking it."
+  },
+  {
+    "topic": "Study skills",
+    "prompt": "What is spaced practice?",
+    "options": [
+      "Studying once",
+      "Studying across separate sessions",
+      "Skipping difficult subjects",
+      "Only reading the night before"
+    ],
+    "answer": 2,
+    "explanation": "Spaced practice distributes study across time rather than concentrating it in one session."
+  },
+  {
+    "topic": "Study skills",
+    "prompt": "After answering a practice question incorrectly, what is a useful next step?",
+    "options": [
+      "Ignore it",
+      "Memorize only the question",
+      "Review the explanation and retry later",
+      "Stop studying the topic"
+    ],
+    "answer": 3,
+    "explanation": "Reviewing feedback and trying again can help identify and correct gaps."
+  },
+  {
+    "topic": "Study skills",
+    "prompt": "Which revision goal is most specific?",
+    "options": [
+      "Study everything",
+      "Read more",
+      "Review five practice questions on enzymes",
+      "Work harder"
+    ],
+    "answer": 3,
+    "explanation": "A specific task is easier to plan and check for completion."
+  }
+]
